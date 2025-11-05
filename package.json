@@ -1,0 +1,23 @@
+{
+  "name": "auto-swap",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "swap": "node --experimental-wasm-modules src/swap.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@blockfrost/blockfrost-js": "^6.0.0",
+    "@emurgo/cardano-serialization-lib-nodejs": "^15.0.1",
+    "@minswap/sdk": "^0.4.3",
+    "bip32": "^5.0.0",
+    "bip39": "^3.1.0",
+    "dotenv": "^17.2.3",
+    "tiny-secp256k1": "^2.2.4"
+  }
+}
